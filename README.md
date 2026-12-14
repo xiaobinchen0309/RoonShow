@@ -95,13 +95,15 @@ ROONSHOW/
 ---
 
 ## 打包说明
+```text
 1、pip install -r requirements.txt
 2、bash build_deb.sh
 打包Linux批处理文件。
 如果要在机顶盒使用，注意32位机顶盒Armv7需要把代码中PyQt6更换为PyQt5就行，已经测试Hi3798MV100机顶盒无桌面环境安装并设置开机启动，直接指挥本机Roon Bridge->USB 解码器->功放->音箱。
----
+```
 
 ## 使用说明
+```text
 1、安装运行软件。
 2、第一次运行，在官方应用中授权，设置-扩展-ROON大屏控制端-启用。
----
+```
