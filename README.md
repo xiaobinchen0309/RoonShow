@@ -81,3 +81,28 @@ ROONSHOW/
 ![界面截图 5](screenshots/screenshots-5.png)
 ![界面截图 6](screenshots/screenshots-6.png)
 ---
+```
+## 树莓派Debian13运行截图
+（也可以使用无桌面环境，设置开机运行，更倾向于作为数播产品）
+![界面截图 1](screenshots/screenshots-debian-1.png)
+![界面截图 2](screenshots/screenshots-debian-2.png)
+---
+```
+## Ubuntu26运行截图（测试机ThinkPad10 2nd Ubuntu GNOME桌面）
+（也可以使用无桌面环境，设置开机运行，更倾向于作为数播产品）
+![界面截图 1](screenshots/screenshots-ubuntu-1.png)
+![界面截图 2](screenshots/screenshots-ubuntu-2.png)
+---
+
+```
+## 打包说明
+1、pip install -r requirements.txt
+2、bash build_deb.sh
+打包Linux批处理文件。
+如果要在机顶盒使用，注意32位机顶盒Armv7需要把代码中PyQt6更换为PyQt5就行，已经测试Hi3798MV100机顶盒无桌面环境安装并设置开机启动，直接指挥本机Roon Bridge->USB 解码器->功放->音箱。
+---
+
+## 使用说明
+1、安装运行软件。
+2、第一次运行，在官方应用中授权，设置-扩展-ROON大屏控制端-启用。
+---
