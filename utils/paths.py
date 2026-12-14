@@ -23,10 +23,10 @@ def resolve_assets_dir() -> Path:
 
 
 def resolve_token_file(filename: str = "roon_token.txt") -> Path:
-    """解析 Roon 授权 token 持久化路径（打包状态下写入可执行文件同级目录，避免写入只读临时目录）"""
-    if getattr(sys, "frozen", False):
-        return Path(sys.executable).resolve().parent / filename
-    return Path(__file__).resolve().parent.parent / filename
+    """解析 Roon 授权 token 持久化路径（统一写入当前用户配置目录 ~/.config/roonshow）"""
+    token_dir = Path.home() / ".config" / "roonshow"
+    token_dir.mkdir(parents=True, exist_ok=True)
+    return token_dir / filename
 
 
 def set_windows_app_id(app_id: str = "BoxTeam.RoonShowConductorPanel.1.0") -> None:
