@@ -81,20 +81,19 @@ ROONSHOW/
 ![界面截图 5](screenshots/screenshots-5.png)
 ![界面截图 6](screenshots/screenshots-6.png)
 ---
-```
+
 ## 树莓派Debian13运行截图
 （也可以使用无桌面环境，设置开机运行，更倾向于作为数播产品）
 ![界面截图 1](screenshots/screenshots-debian-1.png)
-![界面截图 2](screenshots/screenshots-debian-2.png)
+![界面截图 2](screenshots/screenshots-debian-1.png)
 ---
-```
+
 ## Ubuntu26运行截图（测试机ThinkPad10 2nd Ubuntu GNOME桌面）
 （也可以使用无桌面环境，设置开机运行，更倾向于作为数播产品）
 ![界面截图 1](screenshots/screenshots-ubuntu-1.png)
 ![界面截图 2](screenshots/screenshots-ubuntu-2.png)
 ---
 
-```
 ## 打包说明
 1、pip install -r requirements.txt
 2、bash build_deb.sh
