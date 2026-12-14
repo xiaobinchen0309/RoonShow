@@ -85,7 +85,7 @@ ROONSHOW/
 ## 树莓派Debian13运行截图
 （也可以使用无桌面环境，设置开机运行，更倾向于作为数播产品）
 ![界面截图 1](screenshots/screenshots-debian-1.png)
-![界面截图 2](screenshots/screenshots-debian-1.png)
+![界面截图 2](screenshots/screenshots-debian-2.png)
 ---
 
 ## Ubuntu26运行截图（测试机ThinkPad10 2nd Ubuntu GNOME桌面）
