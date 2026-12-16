@@ -94,10 +94,19 @@ ROONSHOW/
 ![界面截图 2](screenshots/screenshots-ubuntu-2.png)
 ---
 
+## arm64机顶盒运行截图（测试机天邑 TY1208-Z机顶盒Armbian_26.08.0_amlogic_s905l_bookworm）
+（也可以使用无桌面环境，设置开机运行，更倾向于作为数播产品）
+![界面截图 1](screenshots/screenshots-arm64-1.png)
+![界面截图 2](screenshots/screenshots-arm64-2.png)
+![界面截图 2](screenshots/screenshots-arm64-3.png)
+![界面截图 2](screenshots/screenshots-arm64-4.png)
+---
+
 ## 打包说明
 ```text
 1、pip install -r requirements.txt
-2、bash build_deb.sh
+2、bash build_deb.sh #x86-linux
+    bash build_arm64_box.sh #arm64-linux
 打包Linux批处理文件。
 如果要在机顶盒使用，注意32位机顶盒Armv7需要把代码中PyQt6更换为PyQt5就行，已经测试Hi3798MV100机顶盒无桌面环境安装并设置开机启动，直接指挥本机Roon Bridge->USB 解码器->功放->音箱。
 ```
